@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Konnect | Desarrollo de software a medida</title>
+<meta name="description" content="Konnect crea sitios web, sistemas de gestión, apps, APIs y automatizaciones a la medida de tu negocio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav" id="top">
+  <div class="wrap nav-in">
+    <a href="#inicio" class="logo" aria-label="Konnect, inicio">
+      <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><circle cx="8" cy="16" r="5" fill="#4C7DFF"/><circle cx="24" cy="8" r="4" fill="#38E0B5"/><circle cx="24" cy="24" r="4" fill="#38E0B5"/><path d="M12 14l8-5M12 18l8 5" stroke="#E9EEFF" stroke-width="2" stroke-linecap="round"/></svg>
+      Konnect
+    </a>
+    <nav id="menu" class="menu" aria-label="Principal">
+      <a href="#servicios">Servicios</a>
+      <a href="#proceso">Proceso</a>
+      <a href="#contacto">Contacto</a>
+      <a href="#contacto" class="btn btn-solid btn-sm">Cotizar proyecto</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <h1>Software a la medida que conecta tu negocio con lo que sigue.</h1>
+      <p class="lead">Diseñamos y programamos sitios web, sistemas de gestión, apps y automatizaciones. Tú cuentas lo que necesitas; nosotros lo construimos, lo publicamos y te acompañamos.</p>
+      <div class="actions">
+        <a href="#servicios" class="btn btn-solid">Ver servicios</a>
+        <a href="#contacto" class="btn btn-ghost">Contáctanos</a>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 400 360" class="net">
+        <g class="links" stroke="#4C7DFF" stroke-width="1.6" fill="none" stroke-linecap="round">
+          <path d="M200 180L80 80"/><path d="M200 180L330 70"/><path d="M200 180L70 260"/><path d="M200 180L340 280"/><path d="M200 180L200 30"/><path d="M200 180L200 335"/><path d="M80 80L200 30"/><path d="M330 70L200 30"/><path d="M70 260L200 335"/><path d="M340 280L200 335"/>
+        </g>
+        <g class="nodes">
+          <circle cx="80" cy="80" r="14" fill="#16224A" stroke="#4C7DFF" stroke-width="2"/>
+          <circle cx="330" cy="70" r="14" fill="#16224A" stroke="#4C7DFF" stroke-width="2"/>
+          <circle cx="70" cy="260" r="14" fill="#16224A" stroke="#4C7DFF" stroke-width="2"/>
+          <circle cx="340" cy="280" r="14" fill="#16224A" stroke="#4C7DFF" stroke-width="2"/>
+          <circle cx="200" cy="30" r="10" fill="#38E0B5"/>
+          <circle cx="200" cy="335" r="10" fill="#38E0B5"/>
+          <circle cx="200" cy="180" r="38" fill="#4C7DFF"/>
+          <circle class="pulse" cx="200" cy="180" r="38" fill="none" stroke="#4C7DFF" stroke-width="2"/>
+          <text x="200" y="187" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-weight="800" font-size="22" fill="#fff">K</text>
+        </g>
+      </svg>
+      <div class="code-chip"><span>POST</span> /api/pedidos <b>201 Creado</b></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="servicios">
+  <div class="wrap">
+    <h2 class="reveal">Lo que programamos para ti</h2>
+    <p class="sub reveal">Tres áreas, un mismo equipo: desde la idea hasta que el sistema está funcionando en producción.</p>
+    <div class="grid3">
+      <article class="card reveal">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg>
+        <h3>Desarrollo web y plataformas a medida</h3>
+        <p>Sitios institucionales, tiendas en línea, portales con usuarios y paneles de administración. Rápidos, seguros y fáciles de mantener.</p>
+      </article>
+      <article class="card reveal">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg>
+        <h3>Apps móviles y sistemas de gestión</h3>
+        <p>Puntos de venta (POS), ERP, control de inventarios y apps para tu equipo o tus clientes, listas para el uso diario.</p>
+      </article>
+      <article class="card reveal">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18a4 4 0 010-8 5 5 0 019.6-1A4.5 4.5 0 1117 18z"/></svg>
+        <h3>Automatización, APIs y nube</h3>
+        <p>Conectamos tus herramientas, eliminamos tareas repetitivas y publicamos tus sistemas en la nube con respaldos y monitoreo.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="proceso">
+  <div class="wrap">
+    <h2 class="reveal">Así trabajamos, de la idea al despliegue</h2>
+    <ol class="steps">
+      <li class="reveal"><h3>Escuchamos</h3><p>Entendemos tu negocio, tus procesos y qué problema quieres resolver.</p></li>
+      <li class="reveal"><h3>Diseñamos</h3><p>Definimos alcance, tiempos y costo, y te mostramos cómo se verá y funcionará.</p></li>
+      <li class="reveal"><h3>Construimos</h3><p>Programamos por etapas y te enseñamos avances para que ajustes sobre la marcha.</p></li>
+      <li class="reveal"><h3>Publicamos y damos soporte</h3><p>Desplegamos, capacitamos a tu equipo y seguimos disponibles para mejoras.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec" id="contacto">
+  <div class="wrap">
+    <h2 class="reveal">Cuéntanos tu proyecto</h2>
+    <p class="sub reveal">Escríbenos o llámanos. Te respondemos con una propuesta clara.</p>
+    <div class="contact">
+      <div class="channels">
+        <a class="channel reveal" href="tel:+529931602983">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg>
+          <span><b>Llamar por teléfono</b><small>+52 993 160 2983</small></span>
+        </a>
+        <div class="channel reveal">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+          <span><b>Enviar correo</b><small><a href="mailto:dvilla1000@hotmail.com" id="mail">dvilla1000@hotmail.com</a></small></span>
+          <button type="button" class="btn btn-ghost btn-sm" id="copy">Copiar correo</button>
+        </div>
+      </div>
+
+      <form class="form reveal" id="form" action="https://formspree.io/f/TU_ID_AQUI" method="POST" novalidate>
+        <label>Nombre<input type="text" name="nombre" autocomplete="name" required></label>
+        <span class="err" data-for="nombre"></span>
+        <label>Correo<input type="email" name="email" autocomplete="email" required></label>
+        <span class="err" data-for="email"></span>
+        <label>¿Qué necesitas?
+          <select name="servicio">
+            <option>Sitio web o plataforma</option>
+            <option>App o sistema de gestión (POS / ERP / inventarios)</option>
+            <option>Automatización, API o nube</option>
+            <option>Otro</option>
+          </select>
+        </label>
+        <label>Mensaje<textarea name="mensaje" rows="4" required></textarea></label>
+        <span class="err" data-for="mensaje"></span>
+        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="hp">
+        <button type="submit" class="btn btn-solid" id="send">Enviar mensaje</button>
+        <p class="status" id="status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <a href="#inicio" class="logo">Konnect</a>
+      <p>Desarrollo de software y servicios de programación.</p>
+    </div>
+    <nav aria-label="Enlaces rápidos">
+      <a href="#servicios">Servicios</a>
+      <a href="#proceso">Proceso</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <div>
+      <a href="tel:+529931602983">+52 993 160 2983</a>
+      <a href="mailto:dvilla1000@hotmail.com">dvilla1000@hotmail.com</a>
+    </div>
+  </div>
+  <p class="copy">© <span id="year"></span> Konnect. Todos los derechos reservados.</p>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="script.js"></script>
+</body>
+</html>
